@@ -143,7 +143,7 @@ alldata_mainqs = alldata %>%
          response, choice_order)
 
 #checking that the correct number of rows / questions are included in the above df
-# assert_that(nrow(alldata_mainqs) %% 40 == 0)
+assert_that(nrow(alldata_mainqs) %% 40 == 0)
 
 #creating columns for each option for manipulation check questions, marking whether they chose the "equal" option, creating a combined correct column that now marks manipulation check as correct if they responded with the low cost door OR if they chose the equal option
 alldata_mainqs_cleaned = alldata_mainqs %>%
@@ -277,7 +277,29 @@ ggplot(alldata_exp2_test1,
                width = 0.15) +
   labs(title = "Replication of Experiment 2",
        x = "Which door do you think someone was\ntrying to tell you something?",
-       y = "Percentage of participants that<br>endorsed the low-cost door") 
+       y = "Percentage of participants that<br>endorsed the low-cost door")
+
+##individual dots for variance
+ggplot(alldata_exp2_test1,
+       mapping = aes(x = block,
+                     y = Response)) +
+  geom_jitter(aes(x = block, y = Response),
+              width = 0.2, height = 0, alpha = 0.15, 
+              color = "navy") +
+  stat_summary(fun = "mean", 
+               geom = "bar",
+               color = "black",
+               fill = "skyblue",
+               width = 0.3) +
+  geom_hline(yintercept = 0.5, linetype = "dashed", linewidth = 0.25) +
+  scale_y_continuous(labels = percent_format(), limits = c(-0.05, 1),
+                     expand = expansion(mult = c(0, 0.05))) +
+  stat_summary(fun.data = "mean_cl_boot",
+               geom = "errorbar",
+               width = 0.15) +
+  labs(title = "Replication of Experiment 2",
+       x = "Which door do you think someone was\ntrying to tell you something?",
+       y = "Percentage of participants that<br>endorsed the low-cost door")
 ```
 ## replication vs original: Exp 2 questions, first trial only (replication) vs performance reported in the paper (original)
 ```{r}
@@ -323,6 +345,28 @@ ggplot(alldata_exp3a_test1,
                width = 0.3) +
   geom_hline(yintercept = 0.5, linetype = "dashed", linewidth = 0.25) +
   scale_y_continuous(labels = percent_format(), limits = c(0, 1),
+                     expand = expansion(mult = c(0, 0.05))) +
+  stat_summary(fun.data = "mean_cl_boot",
+               geom = "errorbar",
+               width = 0.15) +
+  labs(title = "Replication of Experiment 3a\n(low-cost condition)",
+       x = "What do you think someone was trying\nto tell you about the door with the object?",
+       y = "Percentage of participants that<br>inferred that they **should not** go<br>through the door with the object") 
+
+##individual dots for variance
+ggplot(alldata_exp3a_test1,
+       mapping = aes(x = block,
+                     y = Response)) +
+  geom_jitter(aes(x = block, y = Response),
+              width = 0.2, height = 0, alpha = 0.15, 
+              color = "navy") +
+  stat_summary(fun = "mean", 
+               geom = "bar",
+               color = "black",
+               fill = "skyblue",
+               width = 0.3) +
+  geom_hline(yintercept = 0.5, linetype = "dashed", linewidth = 0.25) +
+  scale_y_continuous(labels = percent_format(), limits = c(-0.05, 1),
                      expand = expansion(mult = c(0, 0.05))) +
   stat_summary(fun.data = "mean_cl_boot",
                geom = "errorbar",
@@ -416,7 +460,7 @@ ggplot(alldata_exp2,
                width = 0.15)   +
   labs(title = "Replication of Experiment 2 (all test trials)",
        x = "Which door do you think someone was\ntrying to tell you something?",
-       y = "Percentage of participants that<br>endorsed the low-cost door")  
+       y = "Percentage of participants that<br>endorsed the low-cost door<br>on all trials")  
 ```
 ## Exp 3a replication; all test trials 
 ```{r fig.height=3, fig.width=4}
@@ -618,7 +662,7 @@ success_exp2_test1 = as.numeric(count(alldata_exp2_test1_success))
 exp2_test1_sample = as.numeric(nrow(alldata_exp2_test1))
 
 #checking that full sample size is 80
-#assert_that(exp2_test1_sample == 80)
+#assert_that(exp2_test1_sample >= 80)
 
 exp2_binom = binom.test(success_exp2_test1, exp2_test1_sample, p = 0.5,
            alternative = "two.sided")
@@ -650,7 +694,7 @@ success_exp3a_test1 = as.numeric(count(alldata_exp3a_test1_success))
 exp3a_test1_sample = as.numeric(nrow(alldata_exp3a_test1))
 
 #checking that full sample size is 80
-#assert_that(exp3a_test1_sample == 80)
+#assert_that(exp3a_test1_sample >= 80)
 
 exp3a_binom = binom.test(success_exp3a_test1, exp3a_test1_sample, p = 0.5,
            alternative = "two.sided")

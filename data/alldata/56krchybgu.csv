@@ -1,0 +1,231 @@
+"success","timeout","failed_images","failed_audio","failed_video","trial_type","trial_index","plugin_version","time_elapsed","subject_id","rt","stimulus","response","block","question","object","correct_choice","correct","choice_order"
+"true","false","[]","[]","[]","preload","0","2.0.0","219","56krchybgu","","","","","","","","",""
+"","","","","","html-keyboard-response","1","2.0.0","5579","56krchybgu","5358","Welcome to the experiment. Press any key to begin."," ","","","","","",""
+"","","","","","html-keyboard-response","2","2.0.0","8086","56krchybgu","2504","<p>You are being invited to participate in a research study titled “Reproducibility of Psychological Science and Instruction.
+    This study is being done by Dr. Bria Long from UC San Diego and associated graduate students in Experimental Methods course. 
+    You were selected to participate in this study because you are an adult in the U.S. and have been a represented population in 
+    previous psychology studies. The purpose of this study is to better understand how well previously published studies in the 
+    psychological field replicate online and with different populations. Your participation in this research should last approximately 
+    5-30 minutes  If you agree to take part in this study, you may be asked to view a set of stimuli, including pictures, sounds, written text, 
+    or videos and then giving some responses via key-presses, verbally, or with paper-and-pencil. We may also observe your choices or preferences
+    among an array of stimuli. These stimuli will be taken directly from or closely adapted from studies that already exist in the
+    published psychological literature. Stimuli will include, e.g., pictures of objects and human faces, audio and video clips, short
+    text passages, etc. None of the stimuli will be disturbing, threatening, or offensive. The online and in-person experiments described 
+    in this protocol will take no more than 30 minutes. An example game you might play would be to click on an image on the screen that 
+    matches a word you hear being said out loud. Your total expected time commitment for this study is between 5-30 minutes, and is specified
+    in the study description. </p>
+    <p>Your participation in this study is completely voluntary and you can withdraw at any time. Choosing not to participate or withdrawing
+    will result in no penalty or loss of benefits to which you are entitled. You are free to skip any question that you choose. </p>
+    <p>We will not be asking for any personally identifying information, and we will handle responses as confidentially as possible. 
+    Your SONA IDs will never be tied to your responses on this survey. However, we cannot guarantee the confidentiality of information 
+    transmitted over the Internet. To minimize this risk, data containing anything that might be personally identifiable (e.g. Prolific IDs 
+    or IP addresses) will be encrypted on transfer and storage and will only be accessible to qualified lab personnel. We will be keeping
+    data collected as part of this experiment indefinitely. This anonymized data (containing neither Prolific IDs nor IP addresses)
+    may be shared with the scientific community or with other participants to be used as stimuli in future studies.</p>
+    <p> If you have questions about this project or if you have a research-related problem, you may contact the researcher(s),  Dr. 
+    Bria Long, brlong@ucsd.edu. If you have any questions concerning your rights as a research subject, you may contact the UC San 
+    Diego Office of IRB Administration at irb@ucsd.edu or 858-246-4777.</p>
+    <p><b>By participating in this research you are indicating that you are at least 18 years old, have read this consent form, and 
+    agree to participate in this research study. Please keep this consent form for your records.</b> <i>Press any key to begin the study.</i></p>
+    "," ","","","","","",""
+"","","","","","html-keyboard-response","3","2.0.0","11905","56krchybgu","3818","<p>In the first part of this experiment, you will see eight pairs of doors one at a time.</p>
+    <p>For each set of doors, you will complete six trials.</p> 
+    <p>The first two trials will have some instructions and the four following trials will require you to answer questions.</p>
+    <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-keyboard-response","4","2.0.0","15871","56krchybgu","3964","<p>Imagine you work in an office with two identical exits.</p>
+     <p>One day, as you're leaving, you see <b>some metersticks</b> in front of the exits.</p>
+     <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-keyboard-response","5","2.0.0","16641","56krchybgu","769","<p>You will have to answer a question on the next slide.</p>
+    <p>You must answer it correctly to continue.</p>
+    <p>If you fail to answer it correctly, you will be sent back to reread the introduction.</p>
+    <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-button-response","6","2.0.0","22344","56krchybgu","5701","<p>What objects are in front of the door?</p>","1","exp2","attention_check","some metersticks","1","true",""
+"","","","","","html-button-response","7","2.0.0","28328","56krchybgu","5981","<p>Which door do you think someone was trying to tell you something?</p>","0","exp2","test","some metersticks","1","false","images/nocost_metersticks.png;images/lowcost_metersticks.png"
+"","","","","","html-button-response","8","2.0.0","33495","56krchybgu","5166","<p>Which door requires more work to walk through?</p>","1","exp2","manipulation_check","some metersticks","0","false","images/lowcost_metersticks.png;equal;images/nocost_metersticks.png"
+"","","","","","html-keyboard-response","9","2.0.0","36987","56krchybgu","3490","<p>Do you think you would be able to walk through this door if you wanted to?</p><img src=""images/lowcost_metersticks.png"" style=""height:500px"">","y","exp2","inclusion","some metersticks","y","true",""
+"","","","","","html-keyboard-response","10","2.0.0","48730","56krchybgu","11742","<p>Imagine you work in an office with two identical exits.</p>
+     <p>One day, as you're leaving, you see <b>a pile of books</b> in front of the exits.</p>
+     <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-keyboard-response","11","2.0.0","55641","56krchybgu","6909","<p>You will have to answer a question on the next slide.</p>
+    <p>You must answer it correctly to continue.</p>
+    <p>If you fail to answer it correctly, you will be sent back to reread the introduction.</p>
+    <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-button-response","12","2.0.0","59845","56krchybgu","4202","<p>What objects are in front of the door?</p>","0","exp2","attention_check","a pile of books","3","false",""
+"","","","","","html-keyboard-response","13","2.0.0","64247","56krchybgu","4401","<p>Imagine you work in an office with two identical exits.</p>
+     <p>One day, as you're leaving, you see <b>a pile of books</b> in front of the exits.</p>
+     <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-keyboard-response","14","2.0.0","67540","56krchybgu","3291","<p>You will have to answer a question on the next slide.</p>
+    <p>You must answer it correctly to continue.</p>
+    <p>If you fail to answer it correctly, you will be sent back to reread the introduction.</p>
+    <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-button-response","15","2.0.0","68811","56krchybgu","1269","<p>What objects are in front of the door?</p>","3","exp2","attention_check","a pile of books","3","true",""
+"","","","","","html-button-response","16","2.0.0","71226","56krchybgu","2413","<p>Which door do you think someone was trying to tell you something?</p>","0","exp2","test","a pile of books","0","true","images/lowcost_books.png;images/nocost_books.png"
+"","","","","","html-button-response","17","2.0.0","75326","56krchybgu","4099","<p>Which door requires more work to walk through?</p>","0","exp2","manipulation_check","a pile of books","0","true","images/lowcost_books.png;images/nocost_books.png;equal"
+"","","","","","html-keyboard-response","18","2.0.0","77827","56krchybgu","2500","<p>Do you think you would be able to walk through this door if you wanted to?</p><img src=""images/lowcost_books.png"" style=""height:500px"">","y","exp2","inclusion","a pile of books","y","true",""
+"","","","","","html-keyboard-response","19","2.0.0","81582","56krchybgu","3755","<p>Imagine you work in an office with two identical exits.</p>
+     <p>One day, as you're leaving, you see <b>a chair</b> in front of the exits.</p>
+     <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-keyboard-response","20","2.0.0","82970","56krchybgu","1388","<p>You will have to answer a question on the next slide.</p>
+    <p>You must answer it correctly to continue.</p>
+    <p>If you fail to answer it correctly, you will be sent back to reread the introduction.</p>
+    <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-button-response","21","2.0.0","83995","56krchybgu","1024","<p>What objects are in front of the door?</p>","3","exp2","attention_check","a chair","3","true",""
+"","","","","","html-button-response","22","2.0.0","86029","56krchybgu","2033","<p>Which door do you think someone was trying to tell you something?</p>","0","exp2","test","a chair","1","false","images/nocost_chairs.png;images/lowcost_chairs.png"
+"","","","","","html-button-response","23","2.0.0","88511","56krchybgu","2481","<p>Which door requires more work to walk through?</p>","2","exp2","manipulation_check","a chair","0","false","images/lowcost_chairs.png;equal;images/nocost_chairs.png"
+"","","","","","html-keyboard-response","24","2.0.0","89863","56krchybgu","1351","<p>Do you think you would be able to walk through this door if you wanted to?</p><img src=""images/lowcost_chairs.png"" style=""height:500px"">","y","exp2","inclusion","a chair","y","true",""
+"","","","","","html-keyboard-response","25","2.0.0","91948","56krchybgu","2085","<p>Imagine you work in an office with two identical exits.</p>
+     <p>One day, as you're leaving, you see <b>a pile of cinderblocks</b> in front of the exits.</p>
+     <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-keyboard-response","26","2.0.0","92537","56krchybgu","589","<p>You will have to answer a question on the next slide.</p>
+    <p>You must answer it correctly to continue.</p>
+    <p>If you fail to answer it correctly, you will be sent back to reread the introduction.</p>
+    <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-button-response","27","2.0.0","93646","56krchybgu","1108","<p>What objects are in front of the door?</p>","2","exp2","attention_check","a pile of cinderblocks","2","true",""
+"","","","","","html-button-response","28","2.0.0","94845","56krchybgu","1199","<p>Which door do you think someone was trying to tell you something?</p>","0","exp2","test","a pile of cinderblocks","1","false","images/nocost_cinderblocks.png;images/lowcost_cinderblocks.png"
+"","","","","","html-button-response","29","2.0.0","98778","56krchybgu","3931","<p>Which door requires more work to walk through?</p>","0","exp2","manipulation_check","a pile of cinderblocks","2","false","images/nocost_cinderblocks.png;equal;images/lowcost_cinderblocks.png"
+"","","","","","html-keyboard-response","30","2.0.0","101211","56krchybgu","2432","<p>Do you think you would be able to walk through this door if you wanted to?</p><img src=""images/lowcost_cinderblocks.png"" style=""height:500px"">","y","exp2","inclusion","a pile of cinderblocks","y","true",""
+"","","","","","html-keyboard-response","31","2.0.0","102501","56krchybgu","1289","<p>Imagine you work in an office with two identical exits.</p>
+     <p>One day, as you're leaving, you see <b>a hat</b> in front of the exits.</p>
+     <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-keyboard-response","32","2.0.0","102892","56krchybgu","390","<p>You will have to answer a question on the next slide.</p>
+    <p>You must answer it correctly to continue.</p>
+    <p>If you fail to answer it correctly, you will be sent back to reread the introduction.</p>
+    <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-button-response","33","2.0.0","104278","56krchybgu","1385","<p>What objects are in front of the door?</p>","3","exp2","attention_check","a hat","3","true",""
+"","","","","","html-button-response","34","2.0.0","107196","56krchybgu","2917","<p>Which door do you think someone was trying to tell you something?</p>","0","exp2","test","a hat","1","false","images/nocost_hat.png;images/lowcost_hat.png"
+"","","","","","html-button-response","35","2.0.0","108880","56krchybgu","1682","<p>Which door requires more work to walk through?</p>","0","exp2","manipulation_check","a hat","2","false","images/nocost_hat.png;equal;images/lowcost_hat.png"
+"","","","","","html-keyboard-response","36","2.0.0","109313","56krchybgu","432","<p>Do you think you would be able to walk through this door if you wanted to?</p><img src=""images/lowcost_hat.png"" style=""height:500px"">","y","exp2","inclusion","a hat","y","true",""
+"","","","","","html-keyboard-response","37","2.0.0","110573","56krchybgu","1259","<p>Imagine you work in an office with two identical exits.</p>
+     <p>One day, as you're leaving, you see <b>a plant</b> in front of the exits.</p>
+     <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-keyboard-response","38","2.0.0","111063","56krchybgu","490","<p>You will have to answer a question on the next slide.</p>
+    <p>You must answer it correctly to continue.</p>
+    <p>If you fail to answer it correctly, you will be sent back to reread the introduction.</p>
+    <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-button-response","39","2.0.0","112278","56krchybgu","1214","<p>What objects are in front of the door?</p>","1","exp2","attention_check","a plant","1","true",""
+"","","","","","html-button-response","40","2.0.0","113929","56krchybgu","1650","<p>Which door do you think someone was trying to tell you something?</p>","1","exp2","test","a plant","0","false","images/lowcost_plant.png;images/nocost_plant.png"
+"","","","","","html-button-response","41","2.0.0","115262","56krchybgu","1333","<p>Which door requires more work to walk through?</p>","2","exp2","manipulation_check","a plant","0","false","images/lowcost_plant.png;equal;images/nocost_plant.png"
+"","","","","","html-keyboard-response","42","2.0.0","116690","56krchybgu","1426","<p>Do you think you would be able to walk through this door if you wanted to?</p><img src=""images/lowcost_plant.png"" style=""height:500px"">","y","exp2","inclusion","a plant","y","true",""
+"","","","","","html-keyboard-response","43","2.0.0","117397","56krchybgu","705","<p>Imagine you work in an office with two identical exits.</p>
+     <p>One day, as you're leaving, you see <b>a fishbowl tied to a tack on the doorframe</b> in front of the exits.</p>
+     <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-keyboard-response","44","2.0.0","118328","56krchybgu","931","<p>You will have to answer a question on the next slide.</p>
+    <p>You must answer it correctly to continue.</p>
+    <p>If you fail to answer it correctly, you will be sent back to reread the introduction.</p>
+    <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-button-response","45","2.0.0","119345","56krchybgu","1016","<p>What objects are in front of the door?</p>","3","exp2","attention_check","a fishbowl tied to a tack on the doorframe","3","true",""
+"","","","","","html-button-response","46","2.0.0","126430","56krchybgu","7084","<p>Which door do you think someone was trying to tell you something?</p>","0","exp2","test","a fishbowl tied to a tack on the doorframe","1","false","images/nocost_fishbowl.png;images/lowcost_fishbowl.png"
+"","","","","","html-button-response","47","2.0.0","128978","56krchybgu","2546","<p>Which door requires more work to walk through?</p>","2","exp2","manipulation_check","a fishbowl tied to a tack on the doorframe","0","false","images/lowcost_fishbowl.png;equal;images/nocost_fishbowl.png"
+"","","","","","html-keyboard-response","48","2.0.0","130237","56krchybgu","1258","<p>Do you think you would be able to walk through this door if you wanted to?</p><img src=""images/lowcost_fishbowl.png"" style=""height:500px"">","y","exp2","inclusion","a fishbowl tied to a tack on the doorframe","y","true",""
+"","","","","","html-keyboard-response","49","2.0.0","131504","56krchybgu","1266","<p>Imagine you work in an office with two identical exits.</p>
+     <p>One day, as you're leaving, you see <b>some tape</b> in front of the exits.</p>
+     <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-keyboard-response","50","2.0.0","131987","56krchybgu","483","<p>You will have to answer a question on the next slide.</p>
+    <p>You must answer it correctly to continue.</p>
+    <p>If you fail to answer it correctly, you will be sent back to reread the introduction.</p>
+    <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-button-response","51","2.0.0","133161","56krchybgu","1172","<p>What objects are in front of the door?</p>","2","exp2","attention_check","some tape","2","true",""
+"","","","","","html-button-response","52","2.0.0","136210","56krchybgu","3048","<p>Which door do you think someone was trying to tell you something?</p>","1","exp2","test","some tape","0","false","images/lowcost_tape.png;images/nocost_tape.png"
+"","","","","","html-button-response","53","2.0.0","136977","56krchybgu","766","<p>Which door requires more work to walk through?</p>","2","exp2","manipulation_check","some tape","1","false","images/nocost_tape.png;images/lowcost_tape.png;equal"
+"","","","","","html-keyboard-response","54","2.0.0","137917","56krchybgu","939","<p>Do you think you would be able to walk through this door if you wanted to?</p><img src=""images/lowcost_tape.png"" style=""height:500px"">","y","exp2","inclusion","some tape","y","true",""
+"","","","","","html-keyboard-response","55","2.0.0","138579","56krchybgu","661","<p>In the second part of this experiment, you will see eight more pairs of doors one at a time.</p>
+    <p>For each set of doors, you will complete six trials.</p> 
+    <p>The first two trials will have some instructions and the four following trials will require you to answer questions.</p>
+    <p><i>Press any key to continue.</i></p>
+    "," ","","","","","",""
+"","","","","","html-keyboard-response","56","2.0.0","140587","56krchybgu","2007","<p>You're leaving an office building and find two identical exits. Near one of the exits is <b>a hat</b>.</p>
+     <p>You're not sure if someone wanted you to walk through this exit or walk through the other one instead.</p>
+     <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-keyboard-response","57","2.0.0","141087","56krchybgu","499","<p>Before you begin, you will have to answer a question on the next slide.</p>
+    <p>You must answer it correctly to continue.</p>
+    <p>If you fail to answer it correctly, you will be sent back to reread the introduction.</p>
+    <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-button-response","58","2.0.0","142278","56krchybgu","1189","<p>What is the only difference between the two exits?</p>","3","exp3a","attention_check","a hat","3","true",""
+"","","","","","html-button-response","59","2.0.0","148911","56krchybgu","6631","<p>What do you think someone was trying to tell you about the door <b>with a hat?</b></p><img src=""images/lowcost_hat.png"" style=""height:500px""><img src=""images/closed_door.png"" style=""height:500px"">","1","exp3a","test","a hat","1","true",""
+"","","","","","html-button-response","60","2.0.0","151162","56krchybgu","2248","<p>Which door requires more work to walk through?</p>","2","exp3a","manipulation_check","a hat","0","false","images/lowcost_hat.png;images/closed_door.png;equal"
+"","","","","","html-keyboard-response","61","2.0.0","152072","56krchybgu","909","<p>Do you think you would be able to walk through this door if you wanted to?</p><img src=""images/lowcost_hat.png"" style=""height:500px"">","y","exp3a","inclusion","a hat","y","true",""
+"","","","","","html-keyboard-response","62","2.0.0","192902","56krchybgu","40828","<p>You're leaving an office building and find two identical exits. Near one of the exits is <b>a chair</b>.</p>
+     <p>You're not sure if someone wanted you to walk through this exit or walk through the other one instead.</p>
+     <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-keyboard-response","63","2.0.0","193690","56krchybgu","786","<p>Before you begin, you will have to answer a question on the next slide.</p>
+    <p>You must answer it correctly to continue.</p>
+    <p>If you fail to answer it correctly, you will be sent back to reread the introduction.</p>
+    <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-button-response","64","2.0.0","194946","56krchybgu","1254","<p>What is the only difference between the two exits?</p>","3","exp3a","attention_check","a chair","3","true",""
+"","","","","","html-button-response","65","2.0.0","199762","56krchybgu","4815","<p>What do you think someone was trying to tell you about the door <b>with a chair?</b></p><img src=""images/open_door.png"" style=""height:500px""><img src=""images/lowcost_chairs.png"" style=""height:500px"">","1","exp3a","test","a chair","1","true",""
+"","","","","","html-button-response","66","2.0.0","207529","56krchybgu","7766","<p>Which door requires more work to walk through?</p>","2","exp3a","manipulation_check","a chair","2","true","equal;images/open_door.png;images/lowcost_chairs.png"
+"","","","","","html-keyboard-response","67","2.0.0","210538","56krchybgu","3007","<p>Do you think you would be able to walk through this door if you wanted to?</p><img src=""images/lowcost_chairs.png"" style=""height:500px"">","y","exp3a","inclusion","a chair","y","true",""
+"","","","","","html-keyboard-response","68","2.0.0","212076","56krchybgu","1537","<p>You're leaving an office building and find two identical exits. Near one of the exits is <b>some metersticks</b>.</p>
+     <p>You're not sure if someone wanted you to walk through this exit or walk through the other one instead.</p>
+     <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-keyboard-response","69","2.0.0","212632","56krchybgu","555","<p>Before you begin, you will have to answer a question on the next slide.</p>
+    <p>You must answer it correctly to continue.</p>
+    <p>If you fail to answer it correctly, you will be sent back to reread the introduction.</p>
+    <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-button-response","70","2.0.0","214061","56krchybgu","1427","<p>What is the only difference between the two exits?</p>","1","exp3a","attention_check","some metersticks","1","true",""
+"","","","","","html-button-response","71","2.0.0","221279","56krchybgu","7217","<p>What do you think someone was trying to tell you about the door <b>with some metersticks?</b></p><img src=""images/lowcost_metersticks.png"" style=""height:500px""><img src=""images/open_door.png"" style=""height:500px"">","0","exp3a","test","some metersticks","1","false",""
+"","","","","","html-button-response","72","2.0.0","222645","56krchybgu","1365","<p>Which door requires more work to walk through?</p>","0","exp3a","manipulation_check","some metersticks","2","false","images/open_door.png;equal;images/lowcost_metersticks.png"
+"","","","","","html-keyboard-response","73","2.0.0","225176","56krchybgu","2529","<p>Do you think you would be able to walk through this door if you wanted to?</p><img src=""images/lowcost_metersticks.png"" style=""height:500px"">","y","exp3a","inclusion","some metersticks","y","true",""
+"","","","","","html-keyboard-response","74","2.0.0","226772","56krchybgu","1596","<p>You're leaving an office building and find two identical exits. Near one of the exits is <b>a fishbowl tied to a tack on the doorframe</b>.</p>
+     <p>You're not sure if someone wanted you to walk through this exit or walk through the other one instead.</p>
+     <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-keyboard-response","75","2.0.0","227172","56krchybgu","399","<p>Before you begin, you will have to answer a question on the next slide.</p>
+    <p>You must answer it correctly to continue.</p>
+    <p>If you fail to answer it correctly, you will be sent back to reread the introduction.</p>
+    <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-button-response","76","2.0.0","228095","56krchybgu","923","<p>What is the only difference between the two exits?</p>","3","exp3a","attention_check","a fishbowl tied to a tack on the doorframe","3","true",""
+"","","","","","html-button-response","77","2.0.0","230749","56krchybgu","2653","<p>What do you think someone was trying to tell you about the door <b>with a fishbowl tied to a tack on the doorframe?</b></p><img src=""images/closed_door.png"" style=""height:500px""><img src=""images/lowcost_fishbowl.png"" style=""height:500px"">","1","exp3a","test","a fishbowl tied to a tack on the doorframe","1","true",""
+"","","","","","html-button-response","78","2.0.0","233246","56krchybgu","2496","<p>Which door requires more work to walk through?</p>","2","exp3a","manipulation_check","a fishbowl tied to a tack on the doorframe","0","false","images/lowcost_fishbowl.png;equal;images/closed_door.png"
+"","","","","","html-keyboard-response","79","2.0.0","235463","56krchybgu","2216","<p>Do you think you would be able to walk through this door if you wanted to?</p><img src=""images/lowcost_fishbowl.png"" style=""height:500px"">","y","exp3a","inclusion","a fishbowl tied to a tack on the doorframe","y","true",""
+"","","","","","html-keyboard-response","80","2.0.0","236714","56krchybgu","1250","<p>You're leaving an office building and find two identical exits. Near one of the exits is <b>a pile of books</b>.</p>
+     <p>You're not sure if someone wanted you to walk through this exit or walk through the other one instead.</p>
+     <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-keyboard-response","81","2.0.0","237248","56krchybgu","534","<p>Before you begin, you will have to answer a question on the next slide.</p>
+    <p>You must answer it correctly to continue.</p>
+    <p>If you fail to answer it correctly, you will be sent back to reread the introduction.</p>
+    <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-button-response","82","2.0.0","238612","56krchybgu","1363","<p>What is the only difference between the two exits?</p>","0","exp3a","attention_check","a pile of books","0","true",""
+"","","","","","html-button-response","83","2.0.0","251752","56krchybgu","13139","<p>What do you think someone was trying to tell you about the door <b>with a pile of books?</b></p><img src=""images/lowcost_books.png"" style=""height:500px""><img src=""images/open_door.png"" style=""height:500px"">","0","exp3a","test","a pile of books","1","false",""
+"","","","","","html-button-response","84","2.0.0","252931","56krchybgu","1177","<p>Which door requires more work to walk through?</p>","2","exp3a","manipulation_check","a pile of books","1","false","images/open_door.png;images/lowcost_books.png;equal"
+"","","","","","html-keyboard-response","85","2.0.0","254028","56krchybgu","1096","<p>Do you think you would be able to walk through this door if you wanted to?</p><img src=""images/lowcost_books.png"" style=""height:500px"">","y","exp3a","inclusion","a pile of books","y","true",""
+"","","","","","html-keyboard-response","86","2.0.0","256347","56krchybgu","2319","<p>You're leaving an office building and find two identical exits. Near one of the exits is <b>a pile of cinderblocks</b>.</p>
+     <p>You're not sure if someone wanted you to walk through this exit or walk through the other one instead.</p>
+     <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-keyboard-response","87","2.0.0","256800","56krchybgu","452","<p>Before you begin, you will have to answer a question on the next slide.</p>
+    <p>You must answer it correctly to continue.</p>
+    <p>If you fail to answer it correctly, you will be sent back to reread the introduction.</p>
+    <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-button-response","88","2.0.0","258064","56krchybgu","1262","<p>What is the only difference between the two exits?</p>","2","exp3a","attention_check","a pile of cinderblocks","2","true",""
+"","","","","","html-button-response","89","2.0.0","267777","56krchybgu","9711","<p>What do you think someone was trying to tell you about the door <b>with a pile of cinderblocks?</b></p><img src=""images/open_door.png"" style=""height:500px""><img src=""images/lowcost_cinderblocks.png"" style=""height:500px"">","1","exp3a","test","a pile of cinderblocks","1","true",""
+"","","","","","html-button-response","90","2.0.0","269814","56krchybgu","2036","<p>Which door requires more work to walk through?</p>","0","exp3a","manipulation_check","a pile of cinderblocks","1","false","equal;images/lowcost_cinderblocks.png;images/open_door.png"
+"","","","","","html-keyboard-response","91","2.0.0","273083","56krchybgu","3268","<p>Do you think you would be able to walk through this door if you wanted to?</p><img src=""images/lowcost_cinderblocks.png"" style=""height:500px"">","y","exp3a","inclusion","a pile of cinderblocks","y","true",""
+"","","","","","html-keyboard-response","92","2.0.0","278821","56krchybgu","5737","<p>You're leaving an office building and find two identical exits. Near one of the exits is <b>a plant</b>.</p>
+     <p>You're not sure if someone wanted you to walk through this exit or walk through the other one instead.</p>
+     <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-keyboard-response","93","2.0.0","279886","56krchybgu","1064","<p>Before you begin, you will have to answer a question on the next slide.</p>
+    <p>You must answer it correctly to continue.</p>
+    <p>If you fail to answer it correctly, you will be sent back to reread the introduction.</p>
+    <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-button-response","94","2.0.0","281364","56krchybgu","1477","<p>What is the only difference between the two exits?</p>","0","exp3a","attention_check","a plant","0","true",""
+"","","","","","html-button-response","95","2.0.0","294262","56krchybgu","12897","<p>What do you think someone was trying to tell you about the door <b>with a plant?</b></p><img src=""images/lowcost_plant.png"" style=""height:500px""><img src=""images/closed_door.png"" style=""height:500px"">","0","exp3a","test","a plant","1","false",""
+"","","","","","html-button-response","96","2.0.0","295313","56krchybgu","1050","<p>Which door requires more work to walk through?</p>","1","exp3a","manipulation_check","a plant","0","false","images/lowcost_plant.png;equal;images/closed_door.png"
+"","","","","","html-keyboard-response","97","2.0.0","296858","56krchybgu","1544","<p>Do you think you would be able to walk through this door if you wanted to?</p><img src=""images/lowcost_plant.png"" style=""height:500px"">","y","exp3a","inclusion","a plant","y","true",""
+"","","","","","html-keyboard-response","98","2.0.0","298010","56krchybgu","1150","<p>You're leaving an office building and find two identical exits. Near one of the exits is <b>some tape</b>.</p>
+     <p>You're not sure if someone wanted you to walk through this exit or walk through the other one instead.</p>
+     <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-keyboard-response","99","2.0.0","298538","56krchybgu","527","<p>Before you begin, you will have to answer a question on the next slide.</p>
+    <p>You must answer it correctly to continue.</p>
+    <p>If you fail to answer it correctly, you will be sent back to reread the introduction.</p>
+    <p><i>Press any key to continue.</i></p>"," ","","","","","",""
+"","","","","","html-button-response","100","2.0.0","300297","56krchybgu","1758","<p>What is the only difference between the two exits?</p>","0","exp3a","attention_check","some tape","0","true",""
+"","","","","","html-button-response","101","2.0.0","302881","56krchybgu","2583","<p>What do you think someone was trying to tell you about the door <b>with some tape?</b></p><img src=""images/closed_door.png"" style=""height:500px""><img src=""images/lowcost_tape.png"" style=""height:500px"">","1","exp3a","test","some tape","1","true",""
+"","","","","","html-button-response","102","2.0.0","303945","56krchybgu","1063","<p>Which door requires more work to walk through?</p>","1","exp3a","manipulation_check","some tape","0","false","images/lowcost_tape.png;equal;images/closed_door.png"
+"","","","","","html-keyboard-response","103","2.0.0","305069","56krchybgu","1123","<p>Do you think you would be able to walk through this door if you wanted to?</p><img src=""images/lowcost_tape.png"" style=""height:500px"">","y","exp3a","inclusion","some tape","y","true",""
+"","","","","","survey-text","104","null","317773","56krchybgu","12615","","people","","","","","",""
+"","","","","","html-keyboard-response","105","2.0.0","324005","56krchybgu","6232","<p>Thank you for participating in the experiment. We are conducting research on reasoning. The current experiment is an attempted replication of the 
+      published paper, 'People can use the placement of objects to infer communicative goals' by Lopez-Brau & Jara-Ettinger, 2023. In this experiment, you were 
+      presented with two options and had to figure out which option another person wanted you to choose. The goal of this experiement is to investigate how humans 
+      infer the communicative meaning of objects from static scenes.</p>
+      <p>If you have any remaining questions about this experiment, please reach out to the primary researcher, Anushka Laha (anlaha@ucsd.edu) or the supervisor, 
+        Dr. Bria Long (brlong@ucsd.edu). <b>Important: make sure to press a key to finish the experiment and save your data to ensure you receive credit for participating
+        in this study. You should be redirected to the SONA website.</b></p>"," ","","","","","",""
