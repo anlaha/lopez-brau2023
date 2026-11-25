@@ -8,7 +8,10 @@ format:
     toc_depth: 3
 ---
 
-<!-- Replication reports should all use this template to standardize reporting across projects.  These reports will be public supplementary materials that accompany the summary report(s) of the aggregate results. -->
+```{r}
+##setting here to refer to the broader folder with the R project instead of the writeup folder with this qmd file
+here::i_am("writeup/Replication Report.qmd")
+```
 
 ## Introduction
   The main goal of this project is to replicate the results from Experiment 2 of the Lopez-Brau & Ettinger (2023) paper. A secondary goal of this project is to partially replicate the results from Experiment 3a of the same paper. The paper broadly revolves around the inferences humans make about the social meaning of objects, specifically investigating whether adults are able to infer the communicative meaning of objects from their placement. Experiment 2 finds that adults believe that objects that impose a low cost on deciders are more likely to be communicative relative to objects that do not impose a cost. Experiment 3 furthers these findings: adults infer that a low-cost object in front of a door serves as a signal communicated by the person who placed the object that others should avoid that door. I anticipate leading projects on similar questions to investigate what inferences children make about the social meaning of objects. Replicating the methods and analysis will therefore be beneficial, serving as background findings motivating my studies and as a first step to brainstorming potential project designs and analysis plans for my own studies.  
@@ -101,7 +104,6 @@ Data preparation following the analysis plan.
 	
 ```{r include=F}
 ### Data Preparation
-install.packages("renv")
 
 #### Load Relevant Libraries and Functions
 library(lme4)
@@ -662,7 +664,7 @@ success_exp2_test1 = as.numeric(count(alldata_exp2_test1_success))
 exp2_test1_sample = as.numeric(nrow(alldata_exp2_test1))
 
 #checking that full sample size is 80
-#assert_that(exp2_test1_sample >= 80)
+assert_that(exp2_test1_sample >= 80)
 
 exp2_binom = binom.test(success_exp2_test1, exp2_test1_sample, p = 0.5,
            alternative = "two.sided")
@@ -694,7 +696,7 @@ success_exp3a_test1 = as.numeric(count(alldata_exp3a_test1_success))
 exp3a_test1_sample = as.numeric(nrow(alldata_exp3a_test1))
 
 #checking that full sample size is 80
-#assert_that(exp3a_test1_sample >= 80)
+assert_that(exp3a_test1_sample >= 80)
 
 exp3a_binom = binom.test(success_exp3a_test1, exp3a_test1_sample, p = 0.5,
            alternative = "two.sided")
