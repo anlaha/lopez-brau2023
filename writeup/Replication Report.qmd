@@ -319,7 +319,7 @@ ggplot(alldata_exp2_rep_og,
   stat_summary(fun = "mean", 
                geom = "bar",
                color = "black",
-               width = 0.3) +
+               width = 0.5) +
   geom_hline(yintercept = 0.5, linetype = "dashed", linewidth = 0.25) +
   scale_fill_manual(values = c("skyblue", "coral")) +
   scale_y_continuous(labels = percent_format(), limits = c(0, 1),
@@ -329,7 +329,7 @@ ggplot(alldata_exp2_rep_og,
                width = 0.15) +
   labs(title = "Replication of Experiment 2 vs. \nOriginal Experiment 2",
        x = "Dataset",
-       y = "Percentage of participants that<br>inferred that they **should not** go<br>through the door with the object") +
+       y = "Percentage of participants that<br>endorsed the low-cost door") +
   scale_x_discrete(labels = c("exp2" = "Replication",
                               "original" = "Original")) +
   theme(axis.text.x = element_text(color = "black"),
@@ -393,7 +393,7 @@ ggplot(alldata_exp3a_rep_og,
   stat_summary(fun = "mean", 
                geom = "bar",
                color = "black",
-               width = 0.3) +
+               width = 0.5) +
   geom_hline(yintercept = 0.5, linetype = "dashed", linewidth = 0.25) +
   scale_fill_manual(values = c("skyblue", "coral")) +
   scale_y_continuous(labels = percent_format(), limits = c(0, 1),
@@ -426,7 +426,7 @@ ggplot(alldata_exp3a_comp,
   stat_summary(fun = "mean", 
                geom = "bar",
                color = "black",
-               width = 0.3) +
+               width = 0.5) +
   geom_hline(yintercept = 0.5, linetype = "dashed", linewidth = 0.25) +
   scale_fill_manual(values = c("skyblue", "steelblue")) +
   scale_y_continuous(labels = percent_format(), limits = c(0, 1),
@@ -686,7 +686,10 @@ compute_bootstrap_exp2 <- boot(data = alldata_exp2_test1$Response,
 bootstrap_exp3a = boot.ci(compute_bootstrap_exp2, type = c("perc", "bca"))
 print(bootstrap_exp3a)
 ```
-
+```{r}
+##exp 2 replication effect size, cohen's h
+h.r2 = ES.h(.7701149, .5)
+```
 ## Exp 3a "low-cost" questions: run binomial test comparing choices of door with object to chance
 ```{r}
 alldata_exp3a_test1_success = alldata_exp3a_test1 %>%
@@ -723,6 +726,10 @@ alldata_exp3a_comp <- matrix(c(success_exp3a_test1, 48, (exp3a_test1_sample - su
 
 # Fisher's exact test
 fisher.test(alldata_exp3a_comp)
+```
+```{r}
+##exp 3a replication effect size, cohen's h
+h.r3 = ES.h(.825, .5)
 ```
 ### EXPLORATORY ANALYSES
 ## Exp 2: analyzing all eight test trials
