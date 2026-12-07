@@ -4,6 +4,14 @@ conditions from) 3a from 'People can use the placement of objects to infer
 communicative goals' by Lopez-Brau & Jara-Ettinger (2023, Cognition) for the 
 course, Psychology 201A at UC San Diego.
 
+Links for reference:
+
+Zenodo DOI: https://doi.org/10.5281/zenodo.24333028;
+GitHub repository: https://github.com/anlaha/lopez-brau2023; 
+Original Paper (PDF): https://github.com/anlaha/lopez-brau2023/tree/main/original_paper;
+OSF preregistration: https://osf.io/aqvh5/overview;
+Experiment link: https://anlaha.github.io/lopez-brau2023/
+
 The repository contains four folders: 
 (i) data: there are three subfolders hosting data from pilot A (non-naive 
 participants),pilot B (naive participants from SONA) and alldata (full sample 
@@ -18,5 +26,3 @@ original graphs), and analyzing the replicated data
 
 The repository also contains an "index.html" file that hosts the experiment as
 presented to participants coded in JSPsych.
-
-Zenodo DOI: https://doi.org/10.5281/zenodo.24333028

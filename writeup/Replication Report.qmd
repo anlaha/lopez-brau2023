@@ -8,25 +8,19 @@ format:
     toc_depth: 3
 ---
 
-```{r}
-##setting here to refer to the broader folder with the R project instead of the writeup folder with this qmd file
+```{r, echo=T}
+##setting wd here to refer to the broader folder with the R project instead of the writeup folder with this qmd file
 here::i_am("writeup/Replication Report.qmd")
 ```
 
 ## Introduction
-  The main goal of this project is to replicate the results from Experiment 2 of the Lopez-Brau & Ettinger (2023) paper. A secondary goal of this project is to partially replicate the results from Experiment 3a of the same paper. The paper broadly revolves around the inferences humans make about the social meaning of objects, specifically investigating whether adults are able to infer the communicative meaning of objects from their placement. Experiment 2 finds that adults believe that objects that impose a low cost on deciders are more likely to be communicative relative to objects that do not impose a cost. Experiment 3 furthers these findings: adults infer that a low-cost object in front of a door serves as a signal communicated by the person who placed the object that others should avoid that door. I anticipate leading projects on similar questions to investigate what inferences children make about the social meaning of objects. Replicating the methods and analysis will therefore be beneficial, serving as background findings motivating my studies and as a first step to brainstorming potential project designs and analysis plans for my own studies.  
-
-  I anticipate the main challenges to be setting up the paradigm, specifically programming it using JavaScript which is unfamiliar to me. I imagine that it might be further challenging to code the study design such that failure on the attention checks reroutes participants to the start of the story and does not allow them to continue with the experiment until they pass the check (as per the published study design). I also anticipate collecting data from SONA to be challenging as the process is new to me.
-  I hope to learn more about coding a jsPsych experiment and collecting data from an adult sample. Gaining skills in carrying out a jsPsych experiment and collecting data on SONA may both be helpful in the case I need to run or pilot studies on adult samples. Given some familiarity I have with running behavioral studies along with transparent materials and code provided by the authors, I am optimistic that this project will be feasible over the course of this quarter. More importantly, I hope to gain familiarity with how to replicate findings from a published project: from finding relevant materials and files from the original paper, to recreating the methods for data collection, all the way to rerunning the original analyses on my dataset and writing them up.
-  
-Link to my repository: https://github.com/anlaha/lopez-brau2023; Original Paper hosted on repository at: https://github.com/anlaha/lopez-brau2023/tree/main/original_paper 
+  The main goal of this project is to replicate the results from Experiment 2 of the Lopez-Brau & Ettinger (2023) paper. A secondary goal of this project is to partially replicate the results from Experiment 3a of the same paper (i.e., only the low-cost condition). The paper broadly revolves around the inferences humans make about the social meaning of objects, specifically investigating whether adults are able to infer the communicative meaning of objects from their placement. Experiment 2 finds that adults believe that objects that impose a low cost on deciders are more likely to be communicative relative to objects that do not impose a cost. Experiment 3 furthers these findings: adults infer that a low-cost object in front of a door serves as a signal communicated by the person who placed the object that others should avoid that door. In Experiment 3a, authors also find that participants' inferences about the communicative meaning of an object is limited to scenarios in which the object imposes a low-cost on someone entering that door, but not when the object does not impose any cost on someone entering that door. Replicating the findings of this project are of special interest because they can (i) provide stronger foundations about what social inferences humans make from their physical worlds, and (ii) open avenues for research that investigates the developmental origins of how we draw these inferences.
 
 ## Methods
 
 ### Power Analysis
 
-Original effect size, power analysis for samples to achieve 80%, 90%, 95% power to detect that effect size.  Considerations of feasibility for selecting planned sample size.
-```{r}
+```{r, echo=T}
 library(pwr)
 
 #original effect size of Exp 2
@@ -68,41 +62,48 @@ of an empty door and a door with an object placed directly in the middle of one 
 
 ### Analysis Plan
 
-  For the first part of the experiment (replication of Exp 2), trials in which participants fail the inclusion question will be excluded from the final dataset. For the second part of the experiment (replication of Exp 3a "low-cost" condition), trials in which participants fail either the inclusion question or the manipulation check will be excluded from the final dataset. The key analyses will be two-tailed binomial tests comparing participants' performance to chance (50%). We will also be conducting bootstrapped 95% CIs for these results.
-  For the data collected in the first part of the study (replicating Exp 2 from the paper), participants' responses will be coded as 0 (choosing the "no-cost" door as more communicative) or 1 (choosing the "low-cost" door as more communicative). We will subset the data collected to measure their responses only to the first test trial (to match the number of trials in the original experiment). Participants' performance will then be compared to chance using a two-tailed binomial test to analyze whether participants chose the "low-cost" door as more communicative compared to the "no-cost" door.
-  We will also run an exploratory test to measure participants' responses across the first part of the study. We will calculate the proportion of test-trials where they chose the "low-cost" door as more communicative and run a one-sample t-test to compare their performance to chance.
-  For the second part of the study (replicating the "low-cost" condition from Exp 3a), participants' responses will be coded as 0 (choosing the door with no object as the one to avoid) or 1 (choosing the door with the object in front as the one to avoid). We will subset the data collected to measure their responses only to the first test trial (to match the number of trials in the original experiment). Participants' performance will again be compared to chance using a two-tailed binomial test to analyze whether participants chose the "low-cost" door as the one that was being used to communicate to others that it should be avoided. 
-  We will again run an exploratory test to measure participants' responses across this second part of the study. We will calculate the proportion of test-trials where they chose the door with the object in front as the one to avoid and run a one-sample t-test to compare their performance to chance.
-  Since we are not collecting new data for the "no-cost" condition, we will be comparing the the original data collected for that condition to the data we collect here in the first test trial of the second part of the study. We will conduct a Fisher’s exact test comparing participants' performance in the two conditions to investigate whether participants inferences of avoiding the door with the object was higher in the "low-cost"
-condition compared to the "no-cost" condition.
+For the first part of the experiment (replication of Exp 2), trials in which participants fail the inclusion question will be excluded from the final dataset. For the second part of the experiment (replication of Exp 3a "low-cost" condition), trials in which participants fail either the inclusion question or the manipulation check will be excluded from the final dataset. The key analyses will be two-tailed binomial tests comparing participants' performance to chance (50%). We will also be conducting bootstrapped 95% CIs for these results.
+  
+For the data collected in the first part of the study (replicating Exp 2 from the paper), participants' responses will be coded as 0 (choosing the "no-cost" door as more communicative) or 1 (choosing the "low-cost" door as more communicative). We will subset the data collected to measure their responses only to the first test trial (to match the number of trials in the original experiment). Participants' performance will then be compared to chance using a two-tailed binomial test to analyze whether participants chose the "low-cost" door as more communicative compared to the "no-cost" door.
+
+We will also run an exploratory test to measure participants' responses across all trials in the first part of the study. We will calculate the proportion of test-trials where they chose the "low-cost" door as more communicative and run a one-sample t-test to compare their performance to chance.
+
+For the second part of the study (replicating the "low-cost" condition from Exp 3a), participants' responses will be coded as 0 (choosing the door with no object as the one to avoid) or 1 (choosing the door with the object in front as the one to avoid). We will subset the data collected to measure their responses only to the first test trial (to match the number of trials in the original experiment). Participants' performance will again be compared to chance using a two-tailed binomial test to analyze whether participants chose the "low-cost" door as the one that was being used to communicate to others that it should be avoided. 
+
+We will again run an exploratory test to measure participants' responses across all trials in this second part of the study. We will calculate the proportion of test-trials where they chose the door with the object in front as the one to avoid and run a one-sample t-test to compare their performance to chance.
+
+Since we are not collecting new data for the "no-cost" condition, we will be comparing the the original data collected for the no-cost condition to the data we collect here in the first test trial of the second part of the study (replicating the low-cost condition). We will conduct a Fisher’s exact test comparing participants' performance in the two conditions to investigate whether participants inferences of avoiding the door with the object was higher in the "low-cost" condition compared to the "no-cost" condition.
 
 
 ### Differences from Original Study
 
-  The most important difference here is that the current project will  be combining the procedures from Experiment 2 and part of Experiment 3a. Therefore, the data will be collected from the same sample of participants instead of two different samples (as in the original set of studies). It is possible that there may be order effects: participants' performance in identifying a "low-cost" door as more communicative (replication of Exp 2) could affect their performance in the trials involving participants' identification of the communicative goal in "low-cost" situations (replication of Exp 3a). There could also be other differences in the results in our replication attempt of the "low-cost" condition of Experiment 3a due to fatigue. 
-  Another major difference here is that we will be having participants respond to all eight versions of test trials both when replicating Exp 2 and Exp 3a, compared to the one test trial run in the original studies. This is to account for the SONA study length requirements. This will also allow us to run a further exploratory test to examine our data. In addition to running a binomial test analyzing each participants' responses to the first test trial for each part of the experiment, we will run one-sample t-tests to analyze whether participants' proportion of responses for each eight set of trials differed from chance. 
-  We have further slightly modified the stimuli presented for the inclusion question. The original study included the question "Do you think you would be able to walk through this door if you wanted to?" with the pictures of both doors, which raises possible confusion about which door the question is referring to. To address this and keeping in mind that we plan to exclude participants specifically if they believe that they cannot physically walk through the "low-cost" door, we only included the picture of the low-cost door with this question.
-  Although the original study was conducted over MTurk (possibly from a more diverse sample), the data for the replication project will be collected from SONA (from UCSD undergraduate students). Aside from the exceptions listed above, we will be following the same analysis plans conducted in the original set of studies. The only other exception is that given that we will only be collecting data for the "low-cost" condition of Experiment 3a in our replication, we will compare the data from our replication project to the "no-cost" condition data collected in the original study. 
+  The most important difference here is that the current project will be combining the procedures from Experiment 2 and part of Experiment 3a. Therefore, the data will be collected from the same sample of participants instead of two different samples (as in the original set of studies). It is possible that there may be order effects: participants' performance in identifying a "low-cost" door as more communicative (replication of Exp 2) could affect their performance in the trials involving participants' identification of the communicative goal in "low-cost" situations (replication of Exp 3a). There could also be other differences in the results in our replication attempt of the "low-cost" condition of Experiment 3a due to fatigue. 
+
+Another major difference here is that we will be having participants respond to all eight versions of test trials both when replicating Exp 2 and Exp 3a, compared to the one test trial run in the original studies. This is to account for the SONA study length requirements. This will also allow us to run a further exploratory test to examine our data. In addition to running a binomial test analyzing each participants' responses to the first test trial for each part of the experiment, we will run one-sample t-tests to analyze whether participants' proportion of responses for each eight set of trials differed from chance. 
+
+We have further slightly modified the stimuli presented for the inclusion question. The original study included the question "Do you think you would be able to walk through this door if you wanted to?" with the pictures of both doors, which raises possible confusion about which door the question is referring to. To address this and keeping in mind that we plan to exclude participants specifically if they believe that they cannot physically walk through the "low-cost" door, we only included the picture of the low-cost door with this question.
+
+Although the original study was conducted over MTurk (possibly from a more diverse sample), the data for the replication project will be collected from SONA (from UCSD undergraduate students). Aside from the exceptions listed above, we will be following the same analysis plans conducted in the original set of studies. The only other exception is that given that we will only be collecting data for the "low-cost" condition of Experiment 3a in our replication, we will compare the data from our replication project to the "no-cost" condition data collected in the original study. 
 
 ### Methods Addendum (Post Data Collection)
 
-You can comment this section out prior to final report with data collection.
+The methods of the replication project exactly matched the preregistered methods as listed above. 
 
 #### Actual Sample
-  Sample size, demographics, data exclusions based on rules spelled out in analysis plan
+
+A total of 95 UCSD undergraduate students completed our experiment through the SONA platform. We had an additional 22 data files from undergraduate students that partially completed the study, but because we are unable to legitimize these responses (e.g., match them to a SONA participant to give them credit, verify that they're not duplicates from participants who stopped midway and then completed the study by clicking on the link again), their data has been excluded from our final dataset. 
+
+For our primary confirmatory analysis replicating Experiment 2, we excluded data from eight participants who failed the inclusion question. For our primary confirmatory analysis replicating Experiment 3a, we excluded data from fifteen participants who failed either the manipulation check, the inclusion question, or both. Therefore, we had a full sample of 87 participants for our primary analysis replicating Experiment 2, and a full sample of 80 participants for our primary analysis replicating the low-cost condition of Experiment 3a. We did not preregister or collect any demographic data for this replication because it was not central to our primary confirmatory analyses.
 
 #### Differences from pre-data collection methods plan
-  Any differences from what was described as the original plan, or “none”.
 
+There were no differences from our pre-data collection methods plan for this replication project (with the small exception of the exclusion of partial data files as listed in the section above).
 
 ## Results
 
-
 ### Data preparation
 
-Data preparation following the analysis plan.
-	
-```{r include=F}
+```{r, echo=T}
 ### Data Preparation
 
 #### Load Relevant Libraries and Functions
@@ -115,9 +116,11 @@ library(ggthemes)
 library(ggtext)
 library(paletteer)
 library(assertthat)
+library(effectsize)
 ```
 
-```{r}
+#### importing data
+```{r, echo=T}
 #### Import data
 
 #setting folder path
@@ -135,7 +138,8 @@ data_list <- lapply(data_files, read.csv)
 alldata <- do.call(rbind, data_list)
 ```
 
-```{r}
+#### cleaning all test trials + excluding participants based on preregistered exclusion criteria
+```{r, echo=T}
 #### Data exclusion / filtering
 
 #filtering rows including the test questions + exclusion criteria questions
@@ -160,7 +164,7 @@ alldata_mainqs_cleaned = alldata_mainqs %>%
   mutate(combined_correct = ifelse((question == "manipulation_check" & response_equal == "equal"), TRUE, correct)) 
 ```
 
-```{r}
+```{r, echo=T}
 ## making the df wider so that response for each question is in a different column
 alldata_mainqs_wide = alldata_mainqs_cleaned %>%
   select(!c(choice0, choice1, choice2, response_equal, correct, response)) %>%
@@ -193,8 +197,8 @@ alldata_exp3a = alldata_test %>%
   filter(block == "exp3a")
 ```
 
-## CONFIRMATORY TEST cleaning: only the first test trial
-```{r}
+#### cleaning ONLY first test trial (confirmatory test) + excluding participants based on preregistered exclusion criteria
+```{r, echo=T}
 ## cleaning for binomial tests - only including the first test trial for each participant for each block (exp 2 and 3a) for each question (test, inclusion, manipulation_check)
 alldata_test1_qs = alldata_mainqs_cleaned %>%
   distinct(subject_id, block, question, 
@@ -225,8 +229,8 @@ alldata_exp3a_test1 = alldata_test1 %>%
   filter(block == "exp3a")
 ```
 
-###Sanity Checks
-```{r}
+#### sanity checks
+```{r, echo=T}
 ##Responses should only be coded as numeric zeroes or ones
 assert_that(is.numeric(alldata_exp2_test1$Response) &&
               all(alldata_exp2_test1$Response %in% c(0, 1)))
@@ -251,18 +255,18 @@ assert_that(all(alldata_pass$manipulation_check == TRUE |
               all(alldata_pass$inclusion == TRUE |
                     alldata_pass$inclusion == "true"))
 ```
-### Confirmatory analysis
+### Visualizations
 
-*Side-by-side graph with original graph is ideal here*
-```{r}
+#### setting the theme
+```{r, echo=T}
 ##setting theme for all graphs
 theme_set(theme_few() +
             theme(text = element_text(size = 10)) +
             theme(axis.text.x = element_blank())+
             theme(axis.title.y = element_markdown()))
 ```
-## key visualization: Exp 2 replication test question; only first test trial
-```{r fig.height=3, fig.width=4}
+#### key visualization 1.0: Exp 2 replication test question; only first test trial
+```{r fig.height=3, fig.width=4, echo=T}
 ggplot(alldata_exp2_test1,
        mapping = aes(x = block,
                      y = Response)) +
@@ -281,7 +285,7 @@ ggplot(alldata_exp2_test1,
        x = "Which door do you think someone was\ntrying to tell you something?",
        y = "Percentage of participants that<br>endorsed the low-cost door")
 
-##individual dots for variance
+##individual dots (each participant) for variance
 ggplot(alldata_exp2_test1,
        mapping = aes(x = block,
                      y = Response)) +
@@ -303,8 +307,9 @@ ggplot(alldata_exp2_test1,
        x = "Which door do you think someone was\ntrying to tell you something?",
        y = "Percentage of participants that<br>endorsed the low-cost door")
 ```
-## replication vs original: Exp 2 questions, first trial only (replication) vs performance reported in the paper (original)
-```{r}
+
+#### key visualization 1.1: Exp 2 questions, first trial only (replication) vs performance reported in the paper (original)
+```{r, echo=T}
 #manually creating a df with the response rate reported in the paper for Exp 2
 original_exp2 = data.frame(Response = rep(c(1, 0), times = c(58, 22)),
                                    block = "original")
@@ -335,8 +340,8 @@ ggplot(alldata_exp2_rep_og,
   theme(axis.text.x = element_text(color = "black"),
         legend.position = "none")
 ```
-## key visualization: Exp 3a low-cost replication test question; only first test trial
-```{r fig.height=3, fig.width=4}
+#### key visualization 2.0: Exp 3a low-cost replication test question; only first test trial
+```{r fig.height=3, fig.width=4, echo=T}
 ggplot(alldata_exp3a_test1,
        mapping = aes(x = block,
                      y = Response)) +
@@ -355,7 +360,7 @@ ggplot(alldata_exp3a_test1,
        x = "What do you think someone was trying\nto tell you about the door with the object?",
        y = "Percentage of participants that<br>inferred that they **should not** go<br>through the door with the object") 
 
-##individual dots for variance
+##individual dots (each participant) for variance
 ggplot(alldata_exp3a_test1,
        mapping = aes(x = block,
                      y = Response)) +
@@ -377,15 +382,15 @@ ggplot(alldata_exp3a_test1,
        x = "What do you think someone was trying\nto tell you about the door with the object?",
        y = "Percentage of participants that<br>inferred that they **should not** go<br>through the door with the object") 
 ```
-## replication vs original: Exp 3a comparison, results from the replication (low-cost) vs original (low-cost)
-```{r}
+#### key visualization 2.1: Exp 3a comparison, results from the replication (low-cost) vs original (low-cost)
+```{r, echo=T}
 #manually creating a df with the response rate reported in the paper for the lowcost condition
 original_exp3a_lowcost = data.frame(Response = rep(c(1, 0), times = c(70, 10)),
                                    block = "lowcost")
 #adding all the rows from the original low cost data to the replicated lowcost data
 alldata_exp3a_rep_og <- bind_rows(alldata_exp3a_test1, original_exp3a_lowcost)
 ```
-```{r fig.height=3, fig.width=4}
+```{r fig.height=3, fig.width=4, echo=T}
 ggplot(alldata_exp3a_rep_og,
        mapping = aes(x = block,
                      y = Response,
@@ -410,15 +415,15 @@ ggplot(alldata_exp3a_rep_og,
         legend.position = "none")
 ```
 
-## across condition replication vs original: results from the replicated Exp 3a "low-cost" questions VS the original Exp 3a "no-cost" questions
-```{r}
+#### key visualization 2.2: across condition; results from the Exp 3a "low-cost" questions (replication) VS the Exp 3a "no-cost" questions (original)
+```{r, echo=T}
 #manually creating a df with the response rate reported in the paper for the nocost condition
 original_exp3a_nocost = data.frame(Response = rep(c(1, 0), times = c(48, 32)),
                                    block = "nocost")
 #adding all the rows from the original no cost data to the replicated lowcost data
 alldata_exp3a_comp <- bind_rows(alldata_exp3a_test1, original_exp3a_nocost)
 ```
-```{r fig.height=3, fig.width=4}
+```{r fig.height=3, fig.width=4, echo=T}
 ggplot(alldata_exp3a_comp,
        mapping = aes(x = block,
                      y = Response,
@@ -443,17 +448,113 @@ ggplot(alldata_exp3a_comp,
         legend.position = "none")
 ```
 
-##EXPLORATORY VISUALIZATIONS
-## Exp 2 replication; all test trials 
-```{r fig.height=3, fig.width=4}
-ggplot(alldata_exp2,
+### Analyses
+#### Confirmatory Analysis 1.0: Exp 2 questions; binomial test comparing choices of "low-cost" door to chance
+```{r, echo=T}
+alldata_exp2_test1_success = alldata_exp2_test1 %>%
+  filter(Response == "1") 
+  
+success_exp2_test1 = as.numeric(count(alldata_exp2_test1_success))
+exp2_test1_sample = as.numeric(nrow(alldata_exp2_test1))
+
+#checking that full sample size is 80
+assert_that(exp2_test1_sample >= 80)
+
+exp2_binom = binom.test(success_exp2_test1, exp2_test1_sample, p = 0.5,
+           alternative = "two.sided")
+print(exp2_binom)
+```
+##### computing bootstrapped 95% CIs for above (confirmatory analysis 1.0)
+```{r, echo=T}
+# Set up the bootstrap functions.
+compute_mean <- function(data, indices) {
+  mean(data[indices], na.rm = TRUE)
+}
+
+# Set the seed and compute the 95% bootstrapped CI.
+set.seed(123)
+compute_bootstrap_exp2 <- boot(data = alldata_exp2_test1$Response, 
+                                statistic = compute_mean,
+                                R = 10000)
+
+bootstrap_exp2 = boot.ci(compute_bootstrap_exp2, type = c("perc", "bca"))
+print(bootstrap_exp2)
+```
+##### effect size for above (confirmatory analysis 1.0)
+```{r, echo=T}
+##exp 2 replication effect size, cohen's h
+h.r2 = ES.h(.7701149, .5)
+```
+
+#### Confirmatory Analysis 2.0: Exp 3a "low-cost" questions; binomial test comparing choices of "you should not walk through the door" to chance
+```{r, echo=T}
+alldata_exp3a_test1_success = alldata_exp3a_test1 %>%
+  filter(Response == "1") 
+  
+success_exp3a_test1 = as.numeric(count(alldata_exp3a_test1_success))
+exp3a_test1_sample = as.numeric(nrow(alldata_exp3a_test1))
+
+#checking that full sample size is 80
+assert_that(exp3a_test1_sample >= 80)
+
+exp3a_binom = binom.test(success_exp3a_test1, exp3a_test1_sample, p = 0.5,
+           alternative = "two.sided")
+print(exp3a_binom)
+```
+##### computing bootstrapped 95% CIs for above (confirmatory analysis 2.0)
+```{r, echo=T}
+# compute the 95% bootstrapped CI.
+compute_bootstrap_exp3a <- boot(data = alldata_exp3a_test1$Response, 
+                                statistic = compute_mean,
+                                R = 10000)
+
+bootstrap_exp3a = boot.ci(compute_bootstrap_exp3a, type = c("perc", "bca"))
+print(bootstrap_exp3a)
+```
+##### effect size for above (confirmatory analysis 2.0)
+```{r, echo=T}
+##exp 3a replication effect size, cohen's h
+h.r3 = ES.h(.825, .5)
+```
+
+#### Exploratory Analysis (preregistered): Exp 3a comparison; Fisher's exact test comparing responses in replicated "low-cost" condition to original "no-cost" condition
+```{r, echo=T}
+# matrix with success on replication low-cost vs original no-cost
+alldata_exp3a_comp <- matrix(c(success_exp3a_test1, 48, (exp3a_test1_sample - success_exp3a_test1), 32), 
+                      nrow = 2,
+                      dimnames = list(Condition = c("Low-cost", "No-cost"),
+                                      Outcome = c("Success", "Failure")))
+
+# Fisher's exact test
+comp_test = fisher.test(alldata_exp3a_comp)
+print(comp_test)
+```
+
+##Exploratory visualizations and analyses
+### Exp 2 replication: all eight test trials (proportion of trials for each participant in which they chose the low-cost door; compared to chance)
+```{r, echo=T}
+#cleaning: one row for each subject + all eight responses -> new column with average responses 
+alldata_exp2_alltest = alldata_exp2 %>%
+  select(!Correct) %>%
+  pivot_wider(names_from = object,
+              values_from = Response) 
+
+alldata_exp2_alltest = alldata_exp2_alltest %>%
+  mutate(Average_Response = rowMeans(alldata_exp2_alltest[4:11], na.rm = TRUE))
+```
+#### Visualizing all eight test trial data from Exp 2 replication
+```{r fig.height=3, fig.width=4, echo=T}
+ggplot(alldata_exp2_alltest,
        mapping = aes(x = TrialType,
-                     y = Response)) +
+                     y = Average_Response)) +
   stat_summary(fun = "mean", 
                geom = "bar",
                color = "black",
                fill = "slateblue1",
                width = 0.3) +
+  geom_jitter(aes(y = Average_Response),
+              width = 0.2, height = 0, alpha = 0.15, 
+              color = "navy") + ##variance (shows percentage of successful trials for each participant)
   geom_hline(yintercept = 0.5, linetype = "dashed", linewidth = 0.25) +
   scale_y_continuous(labels = percent_format(), limits = c(0, 1),
                      expand = expansion(mult = c(0, 0.05))) +
@@ -462,18 +563,43 @@ ggplot(alldata_exp2,
                width = 0.15)   +
   labs(title = "Replication of Experiment 2 (all test trials)",
        x = "Which door do you think someone was\ntrying to tell you something?",
-       y = "Percentage of participants that<br>endorsed the low-cost door<br>on all trials")  
+       y = "Percentage of trials in which<br>participants endorsed the low-cost door")  
 ```
-## Exp 3a replication; all test trials 
-```{r fig.height=3, fig.width=4}
-ggplot(alldata_exp3a,
+#### Analyzing all eight test trial data from Exp 2 replication
+```{r, echo=T}
+#one-sample t-test
+exp2_ttest = t.test(alldata_exp2_alltest$Average_Response, mu = 0.5, alternative = "two.sided")
+print(exp2_ttest)
+#effect size
+exp2_cd = cohens_d(alldata_exp2_alltest$Average_Response, mu = 0.5)
+print(exp2_cd)
+```
+
+### Exp 3a replication: all eight test trials (proportion of trials for each participant in which they chose "you should not walk through the door"; compared to chance)
+## Exp 3a: analyzing all eight test trials
+```{r, echo=T}
+#cleaning: one row for each subject + all eight responses -> new column with average responses 
+alldata_exp3a_alltest = alldata_exp3a %>%
+  select(!Correct) %>%
+  pivot_wider(names_from = object,
+              values_from = Response) 
+
+alldata_exp3a_alltest = alldata_exp3a_alltest %>%
+  mutate(Average_Response = rowMeans(alldata_exp3a_alltest[4:11], na.rm = TRUE))
+```
+#### Visualizing all eight test trial data from Exp 3a replication
+```{r fig.height=3, fig.width=4, echo=T}
+ggplot(alldata_exp3a_alltest,
        mapping = aes(x = TrialType,
-                     y = Response)) +
+                     y = Average_Response)) +
   stat_summary(fun = "mean", 
                geom = "bar",
                color = "black",
                fill = "slateblue1",
                width = 0.3) +
+  geom_jitter(aes(y = Average_Response),
+              width = 0.2, height = 0, alpha = 0.15, 
+              color = "navy") + ##variance (shows percentage of successful trials for each participant)
   geom_hline(yintercept = 0.5, linetype = "dashed", linewidth = 0.25) +
   scale_y_continuous(labels = percent_format(), limits = c(0, 1),
                      expand = expansion(mult = c(0, 0.05))) +
@@ -482,11 +608,43 @@ ggplot(alldata_exp3a,
                width = 0.15)   +
   labs(title = "Replication of Experiment 3a:\nlow-cost condition (all test trials)",
        x = "What do you think someone was trying\nto tell you about the door with the object?",
-       y = "Percentage of participants that<br>inferred that they **should not** go<br>through the door with the object")
+       y = "Percentage of trials in which participants<br>inferred that they **should not** go through<br>the door with the object")
+```
+### Analyzing all eight test trial data from Exp 3a replication
+```{r, echo=T}
+#one-sample t-test
+exp3a_ttest = t.test(alldata_exp3a_alltest$Average_Response, mu = 0.5, alternative = "two.sided")
+print(exp3a_ttest)
+#effect size
+exp3a_cd = cohens_d(alldata_exp3a_alltest$Average_Response, mu = 0.5)
+print(exp3a_cd)
 ```
 
-## Exp 2 replication; all test trials faceted by object type
-```{r fig.height=3, fig.width=7}
+## Discussion
+
+### Summary of Replication Attempt
+
+Experiment 2 of the original paper found that 72.50% of participants endorsed the low-cost door as more likely to be communicative (95% CI: 62.50%-82.50%; p < 0.001 from a two-tailed binomial test). We calculated their original effect size to be Cohen's h = `r round(h.2, digits = 2)`. In our replication of this experiment, we found that `r round(exp2_binom$estimate*100, digits = 2)`% of participants endorsed the low-cost door as more likely to be communicative (bootstrapped 95% CI: `r round(bootstrap_exp2$percent[4]*100, digits = 2)`%-`r round(bootstrap_exp2$percent[5]*100, digits = 2)`%; p < .001 from a two-tailed binomial test) with an effect size of Cohen's h = `r round(h.r2, digits = 2)`. Therefore, our project successfully replicated the findings from the original Experiment 2, with a marginally higher effect size. 
+  
+For Experiment 3a of the original paper, the authors found that 87.50% of participants in the low-cost condition inferred that they were supposed to avoid the door with the object (95% CI: 80.00%−93.75%; p<0.001 from a two-tailed binomial test). We calculated their original effect size to be Cohen's h = `r round(h.3, digits = 2)`. In our replication of this condition of the experiment, we found that `r round(exp3a_binom$estimate*100, digits = 2)`% of participants inferred that someone was communicating that they should not walk through the door with the low-cost object (bootstrapped 95% CI: `r round(bootstrap_exp3a$percent[4]*100, digits = 2)`%-`r round(bootstrap_exp3a$percent[5]*100, digits = 2)`%; p < .001 from a two-tailed binomial test) with an effect size of Cohen's h = `r round(h.r3, digits = 2)`. Our project seemingly replicated the findings from the low-cost condition of the original Experiment 3a, with a marginally lower effect size. 
+
+Although we were unable to collect data for the control (no-cost) condition of Experiment 3a, we compared the data from the original no-cost condition to the data from our replicated low-cost condition. The authors had found that only 60.00% of participants in the no-cost condition inferred that the door with an object should be avoided (95% CI: 48.75%−70.00%; p = 0.093 from a two-tailed binomial test), indicating chance level performance. The original comparison found that the number of participants who inferred that they should avoid the door was significantly higher in the low-cost condition compared to the no-cost condition (p < 0.001 by Fisher’s exact test). The two-sided Fisher's exact test using our replicated data from the low-cost condition revealed that the number of participants who inferred that they should avoid the low-cost door (`r round(alldata_exp3a_comp[1])`/80; `r round(exp3a_binom$estimate*100, digits = 2)`%) in our replicated data was significantly higher than those who inferred that they should avoid the no-cost door (`r round(alldata_exp3a_comp[2])`/80; 60.00%) in their original data (p = `r round(comp_test$p.value, digits = 3)`, OR = `r round(comp_test$estimate, digits = 2)`, 95% CI: [`r round(comp_test$conf.int[1], digits = 2)`, `r round(comp_test$conf.int[2], digits = 2)`]). Our results were largely in line with the original findings from Experiment 3a. However, we note that the methods replicating Experiment 3a in the current project were modified from the original procedure (specifically, participants here completed eight sets of trials for Experiment 2 before moving on to Experiment 3a) and thus, our results may have been influenced by these differences.
+
+### Exploratory Results
+
+In our replication project, we further included eight sets of trials using both the methods for Experiment 2 and for the low-cost condition of Experiment 3a. This allowed us to run additional exploratory analyses investigating whether participants overall endorsed the low-cost door (i) as more communicative and (ii) as communicating that others should avoid that door.
+
+In our extended replication of Experiment 2, we found that participants inferred that someone was communicating that they should not walk through the door with the low-cost object in `r round(exp2_ttest$estimate*100, digits = 2)`% of trials (t(`r round(exp2_ttest$parameter + 1)`) = `r round(exp2_ttest$statistic, digits = 2)`, p < .001, d = `r round(exp2_cd$Cohens_d, digits = 2)`). In our extended replication of Experiment 3a, we found that participants inferred that someone placed a low-cost object to communicate that others should not walk through that door in `r round(exp3a_ttest$estimate*100, digits = 2)`% of trials (t(`r round(exp3a_ttest$parameter + 1)`) = `r round(exp3a_ttest$statistic, digits = 2)`, p < .001, d = `r round(exp3a_cd$Cohens_d, digits = 2)`). We found that across all eight trials participants made similar inferences as our primary confirmatory analyses and the original findings. 
+
+It is important to note that the repeated structure of the paradigm is especially vulnerable to demand characteristics. It is possible that the large effect sizes that result from examining participants' performance in all eight test trials for both Experiment 2 and Experiment 3a reflect these demand characteristics rather than a true effect size of larger size. Nonetheless, our exploratory analyses provide some evidence that participants make inferences about low-cost objects being communicative blockers consistently across different objects and multiple trials.
+
+### Commentary
+ 
+All three primary analyses we ran for this project successfully replicated the original findings in a new population of UCSD undergraduate students with medium to large effect sizes that were similar to the original effect sizes. Furthermore, our exploratory analyses yielded large effect sizes, possibly extending these findings to suggest that participants consistently make these inferences. As in the original paper, we find that people believe that objects that impose a low cost on deciders are more likely to be communicative compared to objects that do not impose a cost. Furthermore, people make inferences about why someone would place the object to impose a cost: inferring that a low-cost object is more likely to mean that they should avoid the door. Taken together, this suggests that adults seem to reliably make inferences about objects being communicative blockers from observing static scenes.
+
+## **Additional Visualizations 
+### Exp 2 replication: all test trials faceted by object type
+```{r fig.height=3, fig.width=7, echo=T}
 ggplot(alldata_exp2,
        mapping = aes(x = TrialType,
                      y = Response,
@@ -511,8 +669,8 @@ ggplot(alldata_exp2,
                                         linewidth = 0.25),
         legend.position = "none")
 ```
-##Exp 3a low-cost condition: all test trials faceted by object type
-```{r fig.height=3, fig.width=7}
+### Exp 3a replication low-cost condition: all test trials faceted by object type
+```{r fig.height=3, fig.width=7, echo=T}
 ggplot(alldata_exp3a,
        mapping = aes(x = TrialType,
                      y = Response,
@@ -537,8 +695,8 @@ ggplot(alldata_exp3a,
                                         linewidth = 0.25),
         legend.position = "none")
 ```
-##Exp 2: all trials (inclusion and test)
-```{r fig.height=4, fig.width=7}
+### Exp 2: performance on inclusion + (all) test trials
+```{r fig.height=4, fig.width=7, echo=T}
 #bar graphs for overall performance for each question
 alldata_mainqs_cleaned %>%
   filter(block == "exp2") %>%
@@ -557,7 +715,7 @@ alldata_mainqs_cleaned %>%
   geom_hline(yintercept = 0.5, linetype = "dashed", linewidth = 0.25) +
   scale_y_continuous(labels = percent_format(), limits = c(0, 1),
                      expand = expansion(mult = c(0, 0.05))) +
-  scale_fill_paletteer_d("rcartocolor::Pastel") +
+  scale_fill_manual(values = c("lightyellow", "skyblue")) +
   stat_summary(fun.data = "mean_cl_boot",
                geom = "errorbar",
                width = 0.15) +
@@ -565,7 +723,6 @@ alldata_mainqs_cleaned %>%
                               "test" = "Which door do you\nthink someone was trying\nto tell you something?")) +
   labs(title = "Replication of Experiment 2 (all trials)",
        y = "Percentage of participants that<br>endorsed the low-cost door") 
-
 
 #connecting lines between each subject ID to compare within subject performance to each question
 alldata_mainqs_cleaned %>%
@@ -578,10 +735,10 @@ alldata_mainqs_cleaned %>%
   stat_summary(fun = "mean",
                geom = "line",
                alpha = 0.4, 
-               color = "lightblue") +
+               color = "lightblue") + ## each line = one participant
   stat_summary(fun = "mean",
                geom = "point",
-               color = "darkblue") +
+               color = "darkblue") + ## average proportion of trials participants succeeded for each trial
   theme(axis.text.x = element_text(size = 12, color = "black"),
         axis.title.x = element_blank(),
         legend.position = "none") +
@@ -594,8 +751,8 @@ alldata_mainqs_cleaned %>%
        y = "Percentage of participants that<br>endorsed the low-cost door")
 ```
 
-##Exp 3a low-cost condition: all trials (inclusion, manipulation check, and test)
-```{r fig.height=4, fig.width=7}
+### Exp 3a: performance on manipulation check + inclusion + (all) test trials
+```{r fig.height=4, fig.width=7, echo=T}
 #bar graphs for overall performance for each question
 alldata_mainqs_cleaned %>%
   filter(block == "exp3a") %>%
@@ -614,7 +771,7 @@ alldata_mainqs_cleaned %>%
   geom_hline(yintercept = 0.5, linetype = "dashed", linewidth = 0.25) +
   scale_y_continuous(labels = percent_format(), limits = c(0, 1),
                      expand = expansion(mult = c(0, 0.05))) +
-  scale_fill_paletteer_d("rcartocolor::Pastel") +
+  scale_fill_manual(values = c("lightyellow", "pink", "skyblue")) +
   stat_summary(fun.data = "mean_cl_boot",
                geom = "errorbar",
                width = 0.15) +
@@ -623,7 +780,6 @@ alldata_mainqs_cleaned %>%
                               "test" = "What do you think\nsomeone was trying to\n tell you about the\ndoor with the object?")) +
   labs(title = "Replication of Experiment 3a (all trials)",
        y = "Percentage of participants that<br>inferred that they **should not** go<br>through the door with the object") 
-
 
 #connecting lines between each subject ID to compare within subject performance to each question
 alldata_mainqs_cleaned %>%
@@ -636,10 +792,10 @@ alldata_mainqs_cleaned %>%
   stat_summary(fun = "mean",
                geom = "line",
                alpha = 0.4, 
-               color = "lightblue") +
+               color = "lightblue") + ## each line = one participant
   stat_summary(fun = "mean",
                geom = "point",
-               color = "darkblue") +
+               color = "darkblue") +  ## average proportion of trials participants succeeded for each trial
   theme(axis.text.x = element_text(size = 12, color = "black"),
         axis.title.x = element_blank(),
         legend.position = "none") +
@@ -652,119 +808,3 @@ alldata_mainqs_cleaned %>%
   labs(title = "Replication of Experiment 3a (each participants' performance\n connected across trials)",
        y = "Percentage of participants that<br>inferred that they **should not** go<br>through the door with the object") 
 ```
-
-
-##ANALYSES
-## Exp 2 questions: run binomial test comparing choices of "low-cost" door to chance
-```{r}
-alldata_exp2_test1_success = alldata_exp2_test1 %>%
-  filter(Response == "1") 
-  
-success_exp2_test1 = as.numeric(count(alldata_exp2_test1_success))
-exp2_test1_sample = as.numeric(nrow(alldata_exp2_test1))
-
-#checking that full sample size is 80
-assert_that(exp2_test1_sample >= 80)
-
-exp2_binom = binom.test(success_exp2_test1, exp2_test1_sample, p = 0.5,
-           alternative = "two.sided")
-print(exp2_binom)
-```
-### compute bootstrapped 95% CIs
-```{r}
-# Set up the bootstrap functions.
-compute_mean <- function(data, indices) {
-  mean(data[indices], na.rm = TRUE)
-}
-
-# Set the seed and compute the 95% bootstrapped CI.
-set.seed(123)
-compute_bootstrap_exp2 <- boot(data = alldata_exp2_test1$Response, 
-                                statistic = compute_mean,
-                                R = 10000)
-
-bootstrap_exp3a = boot.ci(compute_bootstrap_exp2, type = c("perc", "bca"))
-print(bootstrap_exp3a)
-```
-```{r}
-##exp 2 replication effect size, cohen's h
-h.r2 = ES.h(.7701149, .5)
-```
-## Exp 3a "low-cost" questions: run binomial test comparing choices of door with object to chance
-```{r}
-alldata_exp3a_test1_success = alldata_exp3a_test1 %>%
-  filter(Response == "1") 
-  
-success_exp3a_test1 = as.numeric(count(alldata_exp3a_test1_success))
-exp3a_test1_sample = as.numeric(nrow(alldata_exp3a_test1))
-
-#checking that full sample size is 80
-assert_that(exp3a_test1_sample >= 80)
-
-exp3a_binom = binom.test(success_exp3a_test1, exp3a_test1_sample, p = 0.5,
-           alternative = "two.sided")
-print(exp3a_binom)
-```
-### compute bootstrapped 95% CIs
-```{r}
-# compute the 95% bootstrapped CI.
-compute_bootstrap_exp3a <- boot(data = alldata_exp3a_test1$Response, 
-                                statistic = compute_mean,
-                                R = 10000)
-
-bootstrap_exp3a = boot.ci(compute_bootstrap_exp3a, type = c("perc", "bca"))
-print(bootstrap_exp3a)
-```
-
-## Exp 3a comparison: run Fisher's test comparing choices of door with object in replicated "low-cost" to original "no-cost"
-```{r}
-# matrix with success on replication low-cost vs original no-cost
-alldata_exp3a_comp <- matrix(c(success_exp3a_test1, 48, (exp3a_test1_sample - success_exp3a_test1), 32), 
-                      nrow = 2,
-                      dimnames = list(Condition = c("Low-cost", "No-cost"),
-                                      Outcome = c("Success", "Failure")))
-
-# Fisher's exact test
-fisher.test(alldata_exp3a_comp)
-```
-```{r}
-##exp 3a replication effect size, cohen's h
-h.r3 = ES.h(.825, .5)
-```
-### EXPLORATORY ANALYSES
-## Exp 2: analyzing all eight test trials
-```{r}
-#cleaning: one row for each subject + all eight responses -> new column with average responses 
-alldata_exp2_alltest = alldata_exp2 %>%
-  select(!Correct) %>%
-  pivot_wider(names_from = object,
-              values_from = Response) 
-
-alldata_exp2_alltest = alldata_exp2_alltest %>%
-  mutate(Average_Response = rowMeans(alldata_exp2_alltest[4:11], na.rm = TRUE))
-
-t.test(alldata_exp2_alltest$Average_Response, mu = 0.5, alternative = "two.sided")
-```
-## Exp 3a: analyzing all eight test trials
-```{r}
-#cleaning: one row for each subject + all eight responses -> new column with average responses 
-alldata_exp3a_alltest = alldata_exp3a %>%
-  select(!Correct) %>%
-  pivot_wider(names_from = object,
-              values_from = Response) 
-
-alldata_exp3a_alltest = alldata_exp3a_alltest %>%
-  mutate(Average_Response = rowMeans(alldata_exp3a_alltest[4:11], na.rm = TRUE))
-
-t.test(alldata_exp3a_alltest$Average_Response, mu = 0.5, alternative = "two.sided")
-```
-
-## Discussion
-
-### Summary of Replication Attempt
-
-Open the discussion section with a paragraph summarizing the primary result from the confirmatory analysis and the assessment of whether it replicated, partially replicated, or failed to replicate the original result.  
-
-### Commentary
-
-Add open-ended commentary (if any) reflecting (a) insights from follow-up exploratory analysis, (b) assessment of the meaning of the replication (or not) - e.g., for a failure to replicate, are the differences between original and present study ones that definitely, plausibly, or are unlikely to have been moderators of the result, and (c) discussion of any objections or challenges raised by the current and original authors about the replication attempt.  None of these need to be long.
