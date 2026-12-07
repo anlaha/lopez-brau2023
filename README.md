@@ -1,4 +1,3 @@
-# Replication Project Template
 This repository is for a project aimed to replicate Experiment 2 and (one of the
 conditions from) 3a from 'People can use the placement of objects to infer 
 communicative goals' by Lopez-Brau & Jara-Ettinger (2023, Cognition) for the 
@@ -24,5 +23,15 @@ final written report of this replication project, including main sections of the
 preregistration, code for preprocessing, visualizing (and comparing to the 
 original graphs), and analyzing the replicated data
 
-The repository also contains an "index.html" file that hosts the experiment as
-presented to participants coded in JSPsych.
+The repository also contains an "index.html" file that was coded in JSPsych/Visual
+Studio and hosts the experiment as presented to participants.
+
+The full report is rendered as a PDF stored in the writeup folder. To run the 
+code, open the "Replication Report.qmd" using RStudio and run all code chunks. 
+If you run into any issues with packages not being installed, make sure to 
+run "renv::restore()" in your console and/or select "Yes" if prompted to 
+install packages (e.g., "Hmisc"). All code chunks have comments and are 
+largely structured based on data cleaning, visualizing, and analyzing, to 
+help track the actions that each code chunk is meant to carry out. You can
+reach out to the original author of this replication project at 
+anlaha@ucsd.edu with any further questions.

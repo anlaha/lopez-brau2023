@@ -303,7 +303,7 @@ ggplot(alldata_exp2_test1,
   stat_summary(fun.data = "mean_cl_boot",
                geom = "errorbar",
                width = 0.15) +
-  labs(title = "Replication of Experiment 2",
+  labs(title = "Replication of Experiment 2 (with each particiant plotted)",
        x = "Which door do you think someone was\ntrying to tell you something?",
        y = "Percentage of participants that<br>endorsed the low-cost door")
 ```
@@ -313,7 +313,7 @@ ggplot(alldata_exp2_test1,
 #manually creating a df with the response rate reported in the paper for Exp 2
 original_exp2 = data.frame(Response = rep(c(1, 0), times = c(58, 22)),
                                    block = "original")
-#adding all the rows from the original low cost data to the replicated lowcost data
+#adding all the rows from the original data to the replicated data
 alldata_exp2_rep_og <- bind_rows(alldata_exp2_test1, original_exp2)
 ```
 ```{r fig.height=3, fig.width=4}
@@ -378,7 +378,7 @@ ggplot(alldata_exp3a_test1,
   stat_summary(fun.data = "mean_cl_boot",
                geom = "errorbar",
                width = 0.15) +
-  labs(title = "Replication of Experiment 3a\n(low-cost condition)",
+  labs(title = "Replication of Experiment 3a (low-cost\n condition; with each particiant plotted)",
        x = "What do you think someone was trying\nto tell you about the door with the object?",
        y = "Percentage of participants that<br>inferred that they **should not** go<br>through the door with the object") 
 ```
@@ -530,8 +530,8 @@ comp_test = fisher.test(alldata_exp3a_comp)
 print(comp_test)
 ```
 
-##Exploratory visualizations and analyses
-### Exp 2 replication: all eight test trials (proportion of trials for each participant in which they chose the low-cost door; compared to chance)
+### Exploratory visualizations and analyses
+#### Exp 2 replication: all eight test trials (proportion of trials for each participant in which they chose the low-cost door; compared to chance)
 ```{r, echo=T}
 #cleaning: one row for each subject + all eight responses -> new column with average responses 
 alldata_exp2_alltest = alldata_exp2 %>%
@@ -542,7 +542,7 @@ alldata_exp2_alltest = alldata_exp2 %>%
 alldata_exp2_alltest = alldata_exp2_alltest %>%
   mutate(Average_Response = rowMeans(alldata_exp2_alltest[4:11], na.rm = TRUE))
 ```
-#### Visualizing all eight test trial data from Exp 2 replication
+##### Visualizing all eight test trial data from Exp 2 replication
 ```{r fig.height=3, fig.width=4, echo=T}
 ggplot(alldata_exp2_alltest,
        mapping = aes(x = TrialType,
@@ -565,7 +565,7 @@ ggplot(alldata_exp2_alltest,
        x = "Which door do you think someone was\ntrying to tell you something?",
        y = "Percentage of trials in which<br>participants endorsed the low-cost door")  
 ```
-#### Analyzing all eight test trial data from Exp 2 replication
+##### Analyzing all eight test trial data from Exp 2 replication
 ```{r, echo=T}
 #one-sample t-test
 exp2_ttest = t.test(alldata_exp2_alltest$Average_Response, mu = 0.5, alternative = "two.sided")
@@ -575,8 +575,7 @@ exp2_cd = cohens_d(alldata_exp2_alltest$Average_Response, mu = 0.5)
 print(exp2_cd)
 ```
 
-### Exp 3a replication: all eight test trials (proportion of trials for each participant in which they chose "you should not walk through the door"; compared to chance)
-## Exp 3a: analyzing all eight test trials
+#### Exp 3a replication: all eight test trials (proportion of trials for each participant in which they chose "you should not walk through the door"; compared to chance)
 ```{r, echo=T}
 #cleaning: one row for each subject + all eight responses -> new column with average responses 
 alldata_exp3a_alltest = alldata_exp3a %>%
@@ -587,7 +586,7 @@ alldata_exp3a_alltest = alldata_exp3a %>%
 alldata_exp3a_alltest = alldata_exp3a_alltest %>%
   mutate(Average_Response = rowMeans(alldata_exp3a_alltest[4:11], na.rm = TRUE))
 ```
-#### Visualizing all eight test trial data from Exp 3a replication
+##### Visualizing all eight test trial data from Exp 3a replication
 ```{r fig.height=3, fig.width=4, echo=T}
 ggplot(alldata_exp3a_alltest,
        mapping = aes(x = TrialType,
@@ -610,7 +609,7 @@ ggplot(alldata_exp3a_alltest,
        x = "What do you think someone was trying\nto tell you about the door with the object?",
        y = "Percentage of trials in which participants<br>inferred that they **should not** go through<br>the door with the object")
 ```
-### Analyzing all eight test trial data from Exp 3a replication
+##### Analyzing all eight test trial data from Exp 3a replication
 ```{r, echo=T}
 #one-sample t-test
 exp3a_ttest = t.test(alldata_exp3a_alltest$Average_Response, mu = 0.5, alternative = "two.sided")
@@ -624,19 +623,19 @@ print(exp3a_cd)
 
 ### Summary of Replication Attempt
 
-Experiment 2 of the original paper found that 72.50% of participants endorsed the low-cost door as more likely to be communicative (95% CI: 62.50%-82.50%; p < 0.001 from a two-tailed binomial test). We calculated their original effect size to be Cohen's h = `r round(h.2, digits = 2)`. In our replication of this experiment, we found that `r round(exp2_binom$estimate*100, digits = 2)`% of participants endorsed the low-cost door as more likely to be communicative (bootstrapped 95% CI: `r round(bootstrap_exp2$percent[4]*100, digits = 2)`%-`r round(bootstrap_exp2$percent[5]*100, digits = 2)`%; p < .001 from a two-tailed binomial test) with an effect size of Cohen's h = `r round(h.r2, digits = 2)`. Therefore, our project successfully replicated the findings from the original Experiment 2, with a marginally higher effect size. 
+Experiment 2 of the original paper found that 72.50% of participants endorsed the low-cost door as more likely to be communicative (95% CI: 62.50%-82.50%; p < 0.001 from a two-tailed binomial test). We calculated their original effect size to be Cohen's h = `r round(h.2, digits = 2)`. In our replication of this experiment, we found that `r round(exp2_binom$estimate*100, digits = 2)`% of participants endorsed the low-cost door as more likely to be communicative (bootstrapped 95% CI: `r round(bootstrap_exp2$percent[4]*100, digits = 2)`%-`r round(bootstrap_exp2$percent[5]*100, digits = 2)`%; p < .001 from a two-tailed binomial test) with an effect size of Cohen's h = `r round(h.r2, digits = 2)`. Therefore, our project successfully replicated the findings from the original Experiment 2, with a marginally larger effect size. 
   
-For Experiment 3a of the original paper, the authors found that 87.50% of participants in the low-cost condition inferred that they were supposed to avoid the door with the object (95% CI: 80.00%−93.75%; p<0.001 from a two-tailed binomial test). We calculated their original effect size to be Cohen's h = `r round(h.3, digits = 2)`. In our replication of this condition of the experiment, we found that `r round(exp3a_binom$estimate*100, digits = 2)`% of participants inferred that someone was communicating that they should not walk through the door with the low-cost object (bootstrapped 95% CI: `r round(bootstrap_exp3a$percent[4]*100, digits = 2)`%-`r round(bootstrap_exp3a$percent[5]*100, digits = 2)`%; p < .001 from a two-tailed binomial test) with an effect size of Cohen's h = `r round(h.r3, digits = 2)`. Our project seemingly replicated the findings from the low-cost condition of the original Experiment 3a, with a marginally lower effect size. 
+For Experiment 3a of the original paper, the authors found that 87.50% of participants in the low-cost condition inferred that they were supposed to avoid the door with the object (95% CI: 80.00%−93.75%; p < .001 from a two-tailed binomial test). We calculated their original effect size to be Cohen's h = `r round(h.3, digits = 2)`. In our replication of this condition of the experiment, we found that `r round(exp3a_binom$estimate*100, digits = 2)`% of participants inferred that someone was communicating that they should not walk through the door with the low-cost object (bootstrapped 95% CI: `r round(bootstrap_exp3a$percent[4]*100, digits = 2)`%-`r round(bootstrap_exp3a$percent[5]*100, digits = 2)`%; p < .001 from a two-tailed binomial test) with an effect size of Cohen's h = `r round(h.r3, digits = 2)`. Our project seemingly replicated the findings from the low-cost condition of the original Experiment 3a, with a marginally smaller effect size. 
 
-Although we were unable to collect data for the control (no-cost) condition of Experiment 3a, we compared the data from the original no-cost condition to the data from our replicated low-cost condition. The authors had found that only 60.00% of participants in the no-cost condition inferred that the door with an object should be avoided (95% CI: 48.75%−70.00%; p = 0.093 from a two-tailed binomial test), indicating chance level performance. The original comparison found that the number of participants who inferred that they should avoid the door was significantly higher in the low-cost condition compared to the no-cost condition (p < 0.001 by Fisher’s exact test). The two-sided Fisher's exact test using our replicated data from the low-cost condition revealed that the number of participants who inferred that they should avoid the low-cost door (`r round(alldata_exp3a_comp[1])`/80; `r round(exp3a_binom$estimate*100, digits = 2)`%) in our replicated data was significantly higher than those who inferred that they should avoid the no-cost door (`r round(alldata_exp3a_comp[2])`/80; 60.00%) in their original data (p = `r round(comp_test$p.value, digits = 3)`, OR = `r round(comp_test$estimate, digits = 2)`, 95% CI: [`r round(comp_test$conf.int[1], digits = 2)`, `r round(comp_test$conf.int[2], digits = 2)`]). Our results were largely in line with the original findings from Experiment 3a. However, we note that the methods replicating Experiment 3a in the current project were modified from the original procedure (specifically, participants here completed eight sets of trials for Experiment 2 before moving on to Experiment 3a) and thus, our results may have been influenced by these differences.
+Although we were unable to collect data for the control (no-cost) condition of Experiment 3a, we compared the data from the original no-cost condition to the data from our replicated low-cost condition. The authors had found that only 60.00% of participants in the no-cost condition inferred that the door with an object should be avoided (95% CI: 48.75%−70.00%; p = .093 from a two-tailed binomial test), indicating chance level performance. The original comparison found that the number of participants who inferred that they should avoid the door was significantly higher in the low-cost condition compared to the no-cost condition (p < 0.001 by Fisher’s exact test). The two-sided Fisher's exact test using our replicated data from the low-cost condition revealed that the number of participants who inferred that they should avoid the low-cost door (`r round(alldata_exp3a_comp[1])`/80; `r round(exp3a_binom$estimate*100, digits = 2)`%) in our replicated data was significantly higher than those who inferred that they should avoid the no-cost door (`r round(alldata_exp3a_comp[2])`/80; 60.00%) in their original data (p = `r round(comp_test$p.value, digits = 3)`, OR = `r round(comp_test$estimate, digits = 2)`, 95% CI: [`r round(comp_test$conf.int[1], digits = 2)`, `r round(comp_test$conf.int[2], digits = 2)`]). Our results were largely in line with the original findings from Experiment 3a. However, we note that the methods replicating Experiment 3a in the current project were modified from the original procedure (specifically, participants here completed eight sets of trials for Experiment 2 before moving on to Experiment 3a) and thus, our results may have been influenced by these differences.
 
 ### Exploratory Results
 
 In our replication project, we further included eight sets of trials using both the methods for Experiment 2 and for the low-cost condition of Experiment 3a. This allowed us to run additional exploratory analyses investigating whether participants overall endorsed the low-cost door (i) as more communicative and (ii) as communicating that others should avoid that door.
 
-In our extended replication of Experiment 2, we found that participants inferred that someone was communicating that they should not walk through the door with the low-cost object in `r round(exp2_ttest$estimate*100, digits = 2)`% of trials (t(`r round(exp2_ttest$parameter + 1)`) = `r round(exp2_ttest$statistic, digits = 2)`, p < .001, d = `r round(exp2_cd$Cohens_d, digits = 2)`). In our extended replication of Experiment 3a, we found that participants inferred that someone placed a low-cost object to communicate that others should not walk through that door in `r round(exp3a_ttest$estimate*100, digits = 2)`% of trials (t(`r round(exp3a_ttest$parameter + 1)`) = `r round(exp3a_ttest$statistic, digits = 2)`, p < .001, d = `r round(exp3a_cd$Cohens_d, digits = 2)`). We found that across all eight trials participants made similar inferences as our primary confirmatory analyses and the original findings. 
+In our extended replication of Experiment 2, we found that participants inferred that the low-cost door was more communicative in `r round(exp2_ttest$estimate*100, digits = 2)`% of trials (t(`r round(exp2_ttest$parameter + 1)`) = `r round(exp2_ttest$statistic, digits = 2)`, p < .001, d = `r round(exp2_cd$Cohens_d, digits = 2)`). In our extended replication of Experiment 3a, we found that participants inferred that someone placed a low-cost object to communicate that others should not walk through that door in `r round(exp3a_ttest$estimate*100, digits = 2)`% of trials (t(`r round(exp3a_ttest$parameter + 1)`) = `r round(exp3a_ttest$statistic, digits = 2)`, p < .001, d = `r round(exp3a_cd$Cohens_d, digits = 2)`). We found that across all eight trials participants made similar inferences as seen in our primary confirmatory analyses and in the original findings. 
 
-It is important to note that the repeated structure of the paradigm is especially vulnerable to demand characteristics. It is possible that the large effect sizes that result from examining participants' performance in all eight test trials for both Experiment 2 and Experiment 3a reflect these demand characteristics rather than a true effect size of larger size. Nonetheless, our exploratory analyses provide some evidence that participants make inferences about low-cost objects being communicative blockers consistently across different objects and multiple trials.
+It is important to note that the repeated structure of the paradigm is especially vulnerable to demand characteristics. It is possible that the large effect sizes that result from examining participants' performance in all eight test trials for both Experiment 2 and Experiment 3a reflect these demand characteristics rather than a true effect of larger size. Nonetheless, our exploratory analyses provide some evidence that participants make inferences about low-cost objects being communicative blockers consistently across different objects and multiple trials.
 
 ### Commentary
  
